@@ -142,8 +142,8 @@ const categories=[
 ];
 const grid=document.getElementById('grid'),search=document.getElementById('search'),chooser=document.getElementById('chooser'),demo=document.getElementById('demo');let selected=null;
 function render(list){grid.innerHTML='';list.forEach((c)=>{const original=categories.indexOf(c);const b=document.createElement('button');b.className='card';b.style.setProperty('--glow',original%3===0?'#64e4d2':original%3===1?'#7aa7ff':'#ffca78');b.innerHTML='<div class="card-top"><span class="emoji">'+c.icon+'</span><span class="arrow">↗</span></div><h3>'+c.name+'</h3><p>'+c.desc+'</p><span class="tag">'+String(original+1).padStart(2,'0')+' &nbsp;•&nbsp; WEBSITE + APP DEMO</span>';b.addEventListener('click',()=>openChoice(original));grid.appendChild(b)});document.getElementById('count').textContent=list.length}
-function openChoice(i){selected=categories[i];document.getElementById('choiceIcon').textContent=selected.icon;document.getElementById('choiceTitle').textContent=selected.name+' Demo';chooser.classList.add('show')}
-function closeChoice(){chooser.classList.remove('show')}
+function openChoice(i){selected=categories[i];if(!selected)return;document.getElementById('choiceIcon').textContent=selected.icon;document.getElementById('choiceTitle').textContent=selected.name+' Demo';chooser.classList.add('show');document.body.style.overflow='hidden';document.getElementById('websiteBtn').focus()}
+function closeChoice(){chooser.classList.remove('show');document.body.style.overflow=''}
 const photoSets={
 "Restaurant":["photo-1517248135467-4c7edcad34c4","photo-1540189549336-e6e99c3679fe","photo-1555396273-367ea4eb4db5","photo-1414235077428-338989a2e8c0"],
 "Cafe":["photo-1501339847302-ac426a4a7cbb","photo-1495474472287-4d71bcdd2085","photo-1442512595331-e89e73853f31","photo-1509042239860-f550ce710b93"],
