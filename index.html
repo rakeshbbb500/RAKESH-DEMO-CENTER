@@ -147,11 +147,19 @@ body{background-image:radial-gradient(ellipse at 10% 0%,#e8f1ff 0,transparent 30
 @media(max-width:800px){.wrap{padding:0 18px 28px!important}#portal>.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;padding-top:92px!important}#portal>.grid .card{min-height:145px!important;padding:15px!important}}
 @media(max-width:380px){#portal>.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}#portal>.grid .card{padding:12px!important;min-height:138px!important}#portal>.grid .card h3{font-size:13px!important}#portal>.grid .card p{font-size:10px!important}#portal>.grid .card .tag{font-size:7px!important}.topbar{right:14px!important;top:10px!important}.topbar .logo{width:50px!important;height:50px!important}}
 
+
+/* Header: logo on the left, 21:9 brand banner beside it */
+.topbar{display:flex;align-items:center;gap:18px;justify-content:space-between;flex-wrap:nowrap}
+.topbar .brand{flex:0 0 auto;min-width:0}
+.header-banner{display:block;width:min(42vw,520px);aspect-ratio:21/9;height:auto;max-height:92px;object-fit:cover;object-position:center;border-radius:12px;border:1px solid #d6e4f5;box-shadow:0 7px 20px #102b5918;flex:0 1 520px}
+.top-actions{flex:0 0 auto}
+@media(max-width:760px){.topbar{flex-wrap:wrap;gap:12px}.header-banner{order:2;width:100%;max-width:100%;max-height:none;flex:1 1 100%}.top-actions{margin-left:auto}}
+
 </style>
 </head>
 <body>
 <div class="wrap" id="portal">
-<header class="topbar"><div class="brand"><img class="logo" src="logo.jpeg" alt="RAKESH BARAIYA Logo"><div><strong>RAKESH BARAIYA</strong><small>APPLICATION & WEBSITE DEVELOPER</small></div></div><div class="top-actions"><span class="live-dot"></span><span>DEMO LIBRARY</span><span class="pill">✦ 18 LIVE CONCEPTS</span></div></header>
+<header class="topbar"><div class="brand"><img class="logo" src="logo.jpeg" alt="RAKESH BARAIYA Logo"><div><strong>RAKESH BARAIYA</strong><small>APPLICATION & WEBSITE DEVELOPER</small></div></div><img class="header-banner" src="banner.jpeg" alt="RAKESH BARAIYA 21:9 brand banner"><div class="top-actions"><span class="live-dot"></span><span>DEMO LIBRARY</span><span class="pill">✦ 18 LIVE CONCEPTS</span></div></header>
 <section class="hero">
  <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> YOUR DIGITAL SHOWCASE</div><h1>તમારા બિઝનેસનું<br><span>ડિજિટલ ભવિષ્ય અહીંથી.</span></h1><p>તમારો બિઝનેસ પસંદ કરો અને જુઓ કે તમારી પોતાની પ્રોફેશનલ Website કેવી દેખાઈ શકે. દરેક ડેમો ખાસ તમારા બિઝનેસના પ્રકાર માટે તૈયાર છે.</p><div class="hero-points"><span>✓ Professional Designs</span><span>✓ Mobile Friendly</span><span>✓ App & Website Concepts</span></div></div>
  <div class="hero-art"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-window"><div class="window-dots"><i></i><i></i><i></i></div><div class="window-image"></div><div class="window-lines"><b></b><i></i><i></i></div><div class="window-bottom"><span>YOUR BRAND</span><strong>ONLINE.</strong></div></div><div class="float-chip chip-top">✦ PREMIUM DESIGN</div><div class="float-chip chip-bottom">↗ READY TO EXPLORE</div></div>
